@@ -3,5 +3,5 @@ import { createFileRoute } from '@tanstack/react-router'
 export const Route = createFileRoute('/')({ component: Home })
 
 function Home() {
-  return <div></div>
+  return <div>Hello Home</div>
 }
